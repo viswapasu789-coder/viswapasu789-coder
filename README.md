@@ -1,4 +1,4 @@
-# Hi there! I'm Viswanath (Kasi) Pasupuleti
+# Hi there! I'm Viswanath Pasupuleti
 
 **ML Engineer | MLOps | Data Engineering | Robotics**
 
