@@ -87,7 +87,7 @@ AWS Certified Machine Learning Specialty | TensorFlow Developer Certificate | Mi
 
 ## Let's Connect!
 
-**Email:** viswapasu789@gmail.com | **LinkedIn:** [Viswanath Pasupuleti](https://linkedin.com/in/viswanath-pasupuleti) | **Location:** Atlanta, GA
+**Email:** viswapasu789@gmail.com | **LinkedIn:** [Viswanath Pasupuleti](https://www.linkedin.com/in/viswanath-pasupuleti-84b3a4258/) | **Location:** Atlanta, GA
 
 ---
 
